@@ -5680,9 +5680,9 @@ __metadata:
   linkType: hard
 
 "tailwind-merge@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "tailwind-merge@npm:2.6.0"
-  checksum: 10c0/fc8a5535524de9f4dacf1c16ab298581c7bb757d68a95faaf28942b1c555a619bba9d4c6726fe83986e44973b315410c1a5226e5354c30ba82353bd6d2288fa5
+  version: 2.6.2
+  resolution: "tailwind-merge@npm:2.6.2"
+  checksum: 10c0/b6b1e70a1dfc93fc4c6713a3d3bf3adf181435ab89e3a5282e2734d7911c52fa2bd0cb83e33ae3e852b6c1656961687494447f8dc1c06efe2e17105990902027
   languageName: node
   linkType: hard
 
